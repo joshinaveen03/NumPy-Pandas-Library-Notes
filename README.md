@@ -38,7 +38,7 @@ By completing this module, students will be able to:
 
 ## Target Audience
 
-Grade 11 Students, STEM Learners, and Beginner Data Science Enthusiasts.
+Grade 11 & 12 Student and Beginner Data Science Enthusiasts.
 
 ## Author
 
